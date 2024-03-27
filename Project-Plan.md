@@ -1,4 +1,4 @@
-## Project Plan for Student Elin Berg for Project in the Course Genome Analysis
+### Project Plan for Student Elin Berg for Project in the Course Genome Analysis
 
 In this project, the following is to be completed:
 
