@@ -27,3 +27,27 @@ The 14 samples extracted for the project were gathered from the stem of the duri
 Potential bottlenecks: The differential equation can only be done after all the steps have been completed - it is important it is done at the planned deadline.
 Both illumina and PacBio reads need to have been assembled to be evaluated and conclude the assembly. It is important that both are run.
 RNA assembly through Trinity can become a bottleneck since it is needed for the annotation.
+
+● What is the aim of your project? What question(s) do you want to answer with your
+research?
+● What type of analyses will you perform in order to answer these questions? And in
+which order? Which softwares will you use? Are there any time bottlenecks? If so,
+can you identify any analyses that will require longer times?
+
+![](file:///C:/Users/Elin/AppData/Local/Temp/e8f3cbb5-82c2-46e6-8399-a4882273b963_Gneome%20analysis%20calendar.zip.963/Sheet1.html)
+
+● What is the time frame for your project? Can you define some time checkpoints for
+when you should have finished certain analyses? When do you need to have finished
+running all the softwares so you can start to analyse the data?
+● What types of data will you be handling? How much space do you need in order to
+store the data? (You might not know that in advance, but pay attention to this as you
+work and manage your available space!)
+● How will you organise your data? (see “Project Organization”)
+
+
+##Data Organization
+
+- Collect metadata and organize it in line with the corresponding files. 8csv-format)
+I will keep data files with unique and informative names.
+Using numbering for my files.
+- Compress FastQ files.
