@@ -8,20 +8,19 @@ The aim of the project is to carry out the following:
 - Transcriptomics and differential expression analyses of a hyperproducer S. rimosus (HP126 or DV3) compared to the wild-type strain (R7)
 
 ## Order of analysis: flowchart
-![Project_flowchart drawio](https://github.com/elinnberg/Genome_analysis/assets/114988747/952f900c-d816-4a34-8fef-6bee8cd4cdf8)
+![Project_flowchart drawio (1)](https://github.com/elinnberg/Genome_analysis/assets/114988747/20f7a437-d006-47d3-bce6-68a2d5fe6e01)
 
 ### Potential bottlenecks: 
 - The differential equation can only be done after all the steps have been completed, therefore it is important it is done at the planned deadline.
-- Both illumina and PacBio reads need to have been assembled to be evaluated and conclude the assembly. It is important that both are run.
 - RNA assembly through Trinity can become a bottleneck since it is needed for the annotation.
 - Pilon wants bam file for mapping and reference assembly, so both the short reads (illumina) and long reads (Pacbio) need to be finished assembled at this point.
 
 ## Planning - assigned time frame and deadlines
-![2024-03-28 (3)](https://github.com/elinnberg/Genome_analysis/assets/114988747/e37acbb1-cc57-467a-8589-b1442815d9aa)
+![2024-03-28 (8)](https://github.com/elinnberg/Genome_analysis/assets/114988747/37d1dc07-3f22-4185-8557-7fcf40b76881)
 
 ## Project Organization
 ### Organizational structure of data in Uppmax
-![2024-03-28 (6)](https://github.com/elinnberg/Genome_analysis/assets/114988747/680e52d9-8f58-4ec7-9ba5-ff38e8078475)
+![2024-03-28 (9)](https://github.com/elinnberg/Genome_analysis/assets/114988747/6602b75d-f8e7-4476-8d18-63e540e9254c)
 
 
 ## Important things to consider
