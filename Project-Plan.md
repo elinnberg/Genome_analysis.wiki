@@ -44,6 +44,7 @@ store the data? (You might not know that in advance, but pay attention to this a
 work and manage your available space!)
 ● How will you organise your data? (see “Project Organization”)
 
+https://docs.google.com/spreadsheets/d/155JAgUtz3RYdNL_MnwUc5N2MAoBrGx0Fg04ivyygVq8/edit#gid=0
 
 ##Data Organization
 
