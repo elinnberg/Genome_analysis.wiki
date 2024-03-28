@@ -1,4 +1,4 @@
-### Project Plan for Student Elin Berg for Project in the Course Genome Analysis
+> Project Plan for Student Elin Berg for Project in the Course Genome Analysis
 
 The durian is a unique fruit popular in Southeast asia, which has a distinct odor and taste. This project will be based on the article "The draft genome of tropical fruit durian (Durio zibethinus)" by Tean Teh et al (2017). which is a stydy that provides an overview of the genome assembly of a durian fruit including full sequencing, assembly and annotation of the fruit's genome. The 14 samples extracted for the project were gathered from the stem of the durian, for one set of isolated chromosomes that were referneced in the article. In this porect, however, the same analysis is performed, but over only one isolated scaffold (mentioned as scaffold 10).
 
