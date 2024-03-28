@@ -23,7 +23,7 @@ RNA assembly through Trinity can become a bottleneck since it is needed for the 
 ![2024-03-28 (6)](https://github.com/elinnberg/Genome_analysis/assets/114988747/680e52d9-8f58-4ec7-9ba5-ff38e8078475)
 
 
-## Importanti things to consider
+## Important things to consider
 
 - Collect metadata and organize it in line with the corresponding files. 8csv-format)
 - Keep data files with unique and informative names.
