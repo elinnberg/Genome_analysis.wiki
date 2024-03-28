@@ -35,7 +35,7 @@ which order? Which softwares will you use? Are there any time bottlenecks? If so
 can you identify any analyses that will require longer times?
 
 ![](file:///C:/Users/Elin/AppData/Local/Temp/e8f3cbb5-82c2-46e6-8399-a4882273b963_Gneome%20analysis%20calendar.zip.963/Sheet1.html)
-
+![](https://docs.google.com/spreadsheets/d/155JAgUtz3RYdNL_MnwUc5N2MAoBrGx0Fg04ivyygVq8/edit#gid=0)
 ● What is the time frame for your project? Can you define some time checkpoints for
 when you should have finished certain analyses? When do you need to have finished
 running all the softwares so you can start to analyse the data?
