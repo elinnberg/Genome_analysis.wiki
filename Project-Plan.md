@@ -12,7 +12,7 @@ The flowcahrt visualizes the flow of the work, where analyses might be connected
 ![Project_flowchart drawio (1)](https://github.com/elinnberg/Genome_analysis/assets/114988747/20f7a437-d006-47d3-bce6-68a2d5fe6e01)
 
 ### Potential bottlenecks: 
-- Pilon wants bam file for mapping and reference assembly, so both the short reads (illumina) and long reads (Pacbio) need to be finished assembled at this point.
+- Pilon wants bam file for mapping and reference assembly, so both the quality control from illumina and the asembly from the long reads (Pacbio) need to be finished assembled at this point. 
 - RNA mapping through STAR can become a bottleneck since it is needed for the annotation.
 - The differential equation can only be done after all the steps have been completed, therefore it is important it is done at the planned deadline.
 
