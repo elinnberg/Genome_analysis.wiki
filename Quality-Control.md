@@ -1,1 +1,1 @@
-Quality control is perfromed on the provided illumina short reads through the program FastQC
+Quality control is perfromed on the provided illumina short reads through the program FastQC. The output was
