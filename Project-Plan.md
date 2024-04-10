@@ -17,7 +17,7 @@ The flowcahrt visualizes the flow of the work, where analyses might be connected
 - The differential equation can only be done after all the steps have been completed, therefore it is important it is done at the planned deadline.
 
 ## Planning - assigned time frame and deadlines
-![2024-03-28 (10)](https://github.com/elinnberg/Genome_analysis/assets/114988747/bddb644c-a56e-4cb0-b185-7c41ce0ed64a)
+![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/cb790bae-cdc4-43a5-a62d-2b6272de6647)
 
 ## Project Organization
 ### Organizational structure of data in Uppmax
