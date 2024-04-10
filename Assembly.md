@@ -6,3 +6,10 @@ The assembly from the provided PacBio reads were coducted through the program Fl
 BWA was performed with aligning the illumina short reads to the assmebled Fasta output obtained from Flye.
 ### Pilon
 Pilon takes the bam file, as a result of the sorted alignments frm the BWA analysis. As well as the assembly to perform fine tuning on the alignment
+
+## Assembly Evaluation
+### QUAST
+Takes the output from pilon to produce several files regarding the quality of the assembly. Available in a local rackham directory called quast_result.
+
+### RepeatMasker
+Assembly fine tuning, so sending in the improved assembly provided from pilon.
