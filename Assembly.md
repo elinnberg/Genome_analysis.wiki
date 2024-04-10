@@ -1,2 +1,8 @@
+## Assembly creation
 The assembly from the provided PacBio reads were coducted through the program Flye. It simply took the raw data from the scaffold 10 and provides several files, such as the assembly.fasta file containing the assembled contig sequence.
 
+## Assembly improvement
+### BWA
+BWA was performed with aligning the illumina short reads to the assmebled Fasta output obtained from Flye.
+### Pilon
+Pilon takes the bam file, as a result of the sorted alignments frm the BWA analysis. As well as the assembly to perform fine tuning on the alignment
