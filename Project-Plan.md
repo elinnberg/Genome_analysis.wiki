@@ -9,7 +9,7 @@ The aim of the project is to carry out the following:
 
 ## Order of analysis: flowchart
 The flowcahrt visualizes the flow of the work, where analyses might be connected, and in which order the steps are to be concluded.
-![Project_flowchart drawio (1)](https://github.com/elinnberg/Genome_analysis/assets/114988747/20f7a437-d006-47d3-bce6-68a2d5fe6e01)
+![Project_flowchart drawio (2)](https://github.com/elinnberg/Genome_analysis/assets/114988747/5ec42e76-fad0-4e69-bd29-f16db38cd0d1)
 
 ### Potential bottlenecks: 
 - Pilon wants bam file for mapping and reference assembly, so both the quality control from illumina and the asembly from the long reads (Pacbio) need to be finished assembled at this point. 
