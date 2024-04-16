@@ -13,3 +13,4 @@ Takes the output from pilon to produce several files regarding the quality of th
 
 ### RepeatMasker
 Assembly fine tuning, so sending in the improved assembly provided from pilon.
+It changes the file i have from pilon, which is called pilon_output.fasta to delete repeats
