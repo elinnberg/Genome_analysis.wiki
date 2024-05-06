@@ -17,3 +17,6 @@ It changes the file i have from pilon, which is called pilon_output.fasta to del
 This is wrong, and this si where i first did  my star and braker with: it is in the directory: RM_63597.WedApr101426272024/
 
 ## Eggnogmapper
+"is a tool for fast functional annotation of already predicted
+sequences (works both for genes and proteins) using precomputed eggNOG-based
+orthology entries."
