@@ -15,3 +15,5 @@ Takes the output from pilon to produce several files regarding the quality of th
 Assembly fine tuning, so sending in the improved assembly provided from pilon.
 It changes the file i have from pilon, which is called pilon_output.fasta to delete repeats. It is now in pilon_output.fasta.masked
 This is wrong, and this si where i first did  my star and braker with: it is in the directory: RM_63597.WedApr101426272024/
+
+## Eggnogmapper
