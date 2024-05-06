@@ -20,3 +20,4 @@ This is wrong, and this si where i first did  my star and braker with: it is in 
 "is a tool for fast functional annotation of already predicted
 sequences (works both for genes and proteins) using precomputed eggNOG-based
 orthology entries."
+emapper.py -m diamond --itype CDS --translate -i pilon_output.fasta.masked -o eggnogresult_final --decorate_gff /home/elinb/Genome_analysis/braker/Durian/augustus.hints.gff
