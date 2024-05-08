@@ -13,3 +13,7 @@ Take the file produced from braker: augustus.hints.gff
 You have to use gff read to compare these to the fasta file from repeadmasker (masked, used in braker).
 Thereafter, to run eggnogmapper you have to use the protein sequence file generated from gffread
 then you decorate it with the gff file as wel!
+
+
+You will have to look at the functional annotation in comparision to the structural annotation
+Eggnogmapper results will show the genes. You have to individually look them up for the heatmap.
