@@ -17,3 +17,6 @@ then you decorate it with the gff file as wel!
 
 You will have to look at the functional annotation in comparision to the structural annotation
 Eggnogmapper results will show the genes. You have to individually look them up for the heatmap.
+
+8/5
+Since htseq does not work for my augustus hints file, I have to redo it. The same script is available under the directory braker_gff (here hopefully a gff3 file will be generated)
