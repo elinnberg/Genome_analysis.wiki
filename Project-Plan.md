@@ -9,6 +9,7 @@ The aim of the project is to carry out the following:
 
 ## Order of analysis: flowchart
 The flowcahrt visualizes the flow of the work, where analyses might be connected, and in which order the steps are to be concluded.
+
 ![Project_flowchart drawio (2)](https://github.com/elinnberg/Genome_analysis/assets/114988747/5ec42e76-fad0-4e69-bd29-f16db38cd0d1)
 
 ### Potential bottlenecks: 
