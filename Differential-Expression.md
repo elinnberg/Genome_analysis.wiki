@@ -34,8 +34,6 @@ DNA binding domain
 
 **2389_t**	Cys_Met_Meta_PP
 Enzymes involved in cysteine and methionine metabolism
-### Alil tissue
-Here, different cultivars of the fruit were gathered based on that the smaples were taken from the aril of the fruit. The two cultivars were musang king and Monthong.
 
 **151_t**       NAM
 (NAC) domain-containing protein -
@@ -64,6 +62,7 @@ Acts as a regulator in contact with strees. Makes sense that it is located at th
 
 transcription factor 
 
+Here, different cultivars of the fruit were gathered based on that the smaples were taken from the aril of the fruit. The two cultivars were musang king and Monthong.
 ![02_volcano_plot_aril](https://github.com/elinnberg/Genome_analysis/assets/114988747/93b96600-021b-4750-b5b5-244d167631a6)
 
-Fo rthis volcano plot it seemingly looks like there is no significant genes of interest when comparing cultivars of the fruit. While not as many variations is to be expected when comparing the same tissue between cultivars, it is surprising that there are no significant genes in this analysis.
+For this volcano plot it seemingly looks like there is no significant genes of interest when comparing cultivars of the fruit. While not as many variations is to be expected when comparing the same tissue between cultivars, it is surprising that there are no significant genes in this analysis.
