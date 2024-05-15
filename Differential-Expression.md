@@ -21,7 +21,7 @@ Here, the samples beginning with SRR604 were chosen, as they were the isolates p
 #### Heatmap
 ![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/59e684b2-4049-4933-8fc0-9b65b41b39dd)
 
-Most improtant genes and found data regarding them:
+Most improtant genes and found data regarding them, from the funtional annotation in eggnogmapper:
 
 **2811_t**	Streptophyta	S	invertase inhibitor	
 This is a type of invertase inhibitors that is in higher plants as essential regulators of sucrose metabolism such that there is enough sucrose present in the plant. These genes were highly expressed in the aril, ehich makes sense since that part of the fruit has the most sugar.
@@ -30,6 +30,7 @@ This is a type of invertase inhibitors that is in higher plants as essential reg
 
 **1324_t**	Myb_DNA-bind_4
 DNA binding domain
+
 **2389_t**	Cys_Met_Meta_PP
 Enzymes involved in cysteine and methionine metabolism
 ### Alil tissue
