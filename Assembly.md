@@ -14,10 +14,3 @@ Takes the output from pilon to produce several files regarding the quality of th
 
 ### RepeatMasker
 Repeatmasker is used for assembly fine tuning. Here is the improved assembly provided from pilon inserted to detect repeats in the assembly and thereafter masking them to be able to ignore repeats with further analysis.
-
-## Eggnogmapper
-Eggnogmapper 
-"is a tool for fast functional annotation of already predicted
-sequences (works both for genes and proteins) using precomputed eggNOG-based
-orthology entries."
-emapper.py -m diamond --itype CDS --translate -i pilon_output.fasta.masked -o eggnogresult_final --decorate_gff /home/elinb/Genome_analysis/braker/Durian/augustus.hints.gff
