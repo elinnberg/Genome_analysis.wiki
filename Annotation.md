@@ -1,5 +1,5 @@
 ## Braker
-Braker takes the repeatmasked fasta pilon output and the RNAsequences that were generated through star to create the annotation.
+Braker takes the repeatmasked fasta pilon output and the RNAsequences that were generated through star to create the annotation. It combines both GeneMark-ET and augustus. However, for this project, the augustus (which is the second part of the braker process) output failed to generate results in the differential expressiona naalysis, therefore most of the evaluation of the assembly is based on the GeneMark-ET from Braker.
 
 ## eggNOGmapper
 ### gff read
