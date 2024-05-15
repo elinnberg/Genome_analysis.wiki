@@ -23,7 +23,7 @@ Here, the samples beginning with SRR604 were chosen, as they were the isolates p
 
 Most improtant genes and found data regarding them, from the funtional annotation in eggnogmapper:
 
-####Expressed highly in alil:
+_Expressed highly in alil:_
 **2811_t**	Streptophyta	S	invertase inhibitor	
 This is a type of invertase inhibitors that is in higher plants as essential regulators of sucrose metabolism such that there is enough sucrose present in the plant. These genes were highly expressed in the aril, ehich makes sense since that part of the fruit has the most sugar.
 
@@ -42,7 +42,7 @@ Enzymes involved in cysteine and methionine metabolism
 Belongs to the ubiquitin-conjugating enzyme family 
 
 
-####Expressed in other tissues:
+_Expressed highly in other tissues_:
 
 **2532_g**
 
