@@ -10,11 +10,11 @@ of the Musang King cultivar, including ripe fruit arils and stem, leaf,
 and roots. In addition, we sequenced RNA from ripe fruit arils of
 two other durian cultivars"
 
-You look at the metadata and the different smaples, make a file when you want to look at cultivars vs place of smapling
-So for example, only choosing one cultivar when regarding the difference ine xpression on different parts of the fruit.
-Only choosing one part of the fruit when looking at expression between species.
+Here, different at the metadata and the samples are used for the different analysis. One metadata file to usewhen you want to look at cultivars vs tissue. By only choosing transcripts from one cultivar when regarding the difference in the expression on different parts of the fruit and
+Only choosing one part of the fruit when looking at expression between cultivars for the same tissue.
 
 ### Comparing tissues
+Here, the samples beginning with SRR604 were chosen, as they were the isolates provided from the Musang King cultivar of the Durian fruit. The samples were collected from different parts of the fruit (
 #### Volcano plot
 ![01_volcano_plot_musangking](https://github.com/elinnberg/Genome_analysis/assets/114988747/f1bac897-96eb-4e5c-98a0-e44c2b6e98a2)
 
