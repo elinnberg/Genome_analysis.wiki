@@ -16,3 +16,11 @@ two other durian cultivars"
 You look at the metadata and the different smaples, make a file when you want to look at cultivars vs place of smapling
 So for example, only choosing one cultivar when regarding the difference ine xpression on different parts of the fruit.
 Only choosing one part of the fruit when looking at expression between species.
+
+### Comparing tissues
+#### Volcano plot
+![01_volcano_plot_musangking](https://github.com/elinnberg/Genome_analysis/assets/114988747/f1bac897-96eb-4e5c-98a0-e44c2b6e98a2)
+
+#### Heatmap
+![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/59e684b2-4049-4933-8fc0-9b65b41b39dd)
+
