@@ -12,5 +12,8 @@ Pilon is a program that does fine tuning for assemblies by using different metho
 QUAST can be used to evaluate the quality of an assembly.
 Takes the output from pilon to produce several files regarding the quality of the assembly (such as a pdf and htlm report). Available in a local rackham directory called quast_result.
 
+![2024-05-15 (2)](https://github.com/elinnberg/Genome_analysis/assets/114988747/5dea0ae3-2fea-46e4-b54d-f9c5a844dcbd)
+The GC content of the assembly - could be used to compare to standard GC-content to get an idea of the quality of the assembly.
+
 ### RepeatMasker
 Repeatmasker is used for assembly fine tuning. Here is the improved assembly provided from pilon inserted to detect repeats in the assembly and thereafter masking them to be able to ignore repeats with further analysis.
