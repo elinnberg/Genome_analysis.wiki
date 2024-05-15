@@ -3,9 +3,9 @@ The assembly from the provided PacBio reads were coducted through the program Fl
 
 ## Assembly improvement
 ### BWA
-BWA was performed with aligning the illumina short reads to the assmebled Fasta output obtained from Flye.
+This is a package that is used ofr mapping short reads to a refernece genome. Therefore, the provided illumina short reads of the genome could be mapped to the assembled PacBio long reads. BWA was therefore performed by mapping the quality controlled illumina short reads to the assmebled Fasta output obtained from Flye.
 ### Pilon
-Pilon takes the bam file, as a result of the sorted alignments frm the BWA analysis. As well as the assembly to perform fine tuning on the alignment
+Pilon is a program that does fine tuning for assemblies by using different methods to find inconsistencies. In this case it takes the bam file, as a result of the sorted alignments from the BWA analysis. As well as the original assembly from Flye to perform fine tuning on the alignment.
 
 ## Assembly Evaluation
 ### QUAST
