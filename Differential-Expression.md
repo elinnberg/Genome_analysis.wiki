@@ -22,11 +22,12 @@ Here, the samples beginning with SRR604 were chosen, as they were the isolates p
 ![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/59e684b2-4049-4933-8fc0-9b65b41b39dd)
 
 Most improtant genes and found data regarding them:
+
 **2811_t**	Streptophyta	S	invertase inhibitor	
 This is a type of invertase inhibitors that is in higher plants as essential regulators of sucrose metabolism such that there is enough sucrose present in the plant. These genes were highly expressed in the aril, ehich makes sense since that part of the fruit has the most sugar.
 
-**1239_t**	3641.EOY22417	1.41e-157	449.0	29FU5@1|root,2RNZZ@2759|Eukaryota,37VT9@33090|Viridiplantae,3GEQP@35493|Streptophyta	35493|Streptophyta	-
-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+**1239_t**	-
+
 **1324_t**	Myb_DNA-bind_4
 DNA binding domain
 **2389_t**	Cys_Met_Meta_PP
