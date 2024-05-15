@@ -12,3 +12,7 @@ Here it is important to differ in the analysis based on cultivar (or something e
 of the Musang King cultivar, including ripe fruit arils and stem, leaf,
 and roots. In addition, we sequenced RNA from ripe fruit arils of
 two other durian cultivars"
+
+You look at the metadata and the different smaples, make a file when you want to look at cultivars vs place of smapling
+So for example, only choosing one cultivar when regarding the difference ine xpression on different parts of the fruit.
+Only choosing one part of the fruit when looking at expression between species.
