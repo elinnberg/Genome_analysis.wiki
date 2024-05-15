@@ -13,7 +13,7 @@ two other durian cultivars"
 Here, different at the metadata and the samples are used for the different analysis. One metadata file to usewhen you want to look at cultivars vs tissue. By only choosing transcripts from one cultivar when regarding the difference in the expression on different parts of the fruit and
 Only choosing one part of the fruit when looking at expression between cultivars for the same tissue.
 
-### Comparing tissues
+### Presenting & Interperating results
 Here, the samples beginning with SRR604 were chosen, as they were the isolates provided from the Musang King cultivar of the Durian fruit. The samples were collected from different parts of the fruit (aril, stem, root, leaf)
 #### Volcano plot
 ![01_volcano_plot_musangking](https://github.com/elinnberg/Genome_analysis/assets/114988747/f1bac897-96eb-4e5c-98a0-e44c2b6e98a2)
