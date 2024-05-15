@@ -9,14 +9,14 @@ Pilon is a program that does fine tuning for assemblies by using different metho
 
 ## Assembly Evaluation
 ### QUAST
-Takes the output from pilon to produce several files regarding the quality of the assembly. Available in a local rackham directory called quast_result.
+QUAST can be used to evaluate the quality of an assembly.
+Takes the output from pilon to produce several files regarding the quality of the assembly (such as a pdf and htlm report). Available in a local rackham directory called quast_result.
 
 ### RepeatMasker
-Assembly fine tuning, so sending in the improved assembly provided from pilon.
-It changes the file i have from pilon, which is called pilon_output.fasta to delete repeats. It is now in pilon_output.fasta.masked
-This is wrong, and this si where i first did  my star and braker with: it is in the directory: RM_63597.WedApr101426272024/
+Repeatmasker is used for assembly fine tuning. Here is the improved assembly provided from pilon inserted to detect repeats in the assembly and thereafter masking them to be able to ignore repeats with further analysis.
 
 ## Eggnogmapper
+Eggnogmapper 
 "is a tool for fast functional annotation of already predicted
 sequences (works both for genes and proteins) using precomputed eggNOG-based
 orthology entries."
