@@ -1,10 +1,7 @@
 ## Htseq
-
-created bai files for every star results, to be used as indexes fr htseq. 
-Htseq take a gff file (this is the augustus hints containing all the annotated genes)
-Htseq couldnt take the augustus file (complained that is was in the wrong frmat). But could take the genemark file that is less detailed.
-
-I do every star result one by one and redirect the results to a htseq_res folder.
+Htseq is a program that counts every gene provided from the annotation. It ocunts (here, for each sample used for RNA sequencing analysis) the amount of gene-coding transcripts detected. This is needed for the DESeq2 analysis. Sicne we need statistics about which genes are expressed more in our sample to determine a difference between samples and/or different cultivars.
+To perform the analysis bai files for every star results were used as indexes for the htseq analysis. 
+Htseq couldnt take the augustus file (complained that is was in the wrong format) generated from BRAKER. However, it could take the genemark file that is less detailed and refined. This means that the result of the project as is, will not be as refined as it possibly could be.
 
 ## DESeq2
 Here it is important to differ in the analysis based on cultivar (or something else such as tissue where the RNA sample is taken from). The article mentions that the RNA samples has been taken from multiple culivars of the durian fruit. To investigate biological processes associated with durian fruit traits.
