@@ -13,7 +13,7 @@ two other durian cultivars"
 Here, different at the metadata and the samples are used for the different analysis. One metadata file to usewhen you want to look at cultivars vs tissue. By only choosing transcripts from one cultivar when regarding the difference in the expression on different parts of the fruit and
 Only choosing one part of the fruit when looking at expression between cultivars for the same tissue.
 
-### Presenting & Interperating results
+## Presenting & Interperating results
 Here, the samples beginning with SRR604 were chosen, as they were the isolates provided from the Musang King cultivar of the Durian fruit. The samples were collected from different parts of the fruit (aril, stem, root, leaf)
 #### Volcano plot Musang King cultivar
 ![01_volcano_plot_musangking](https://github.com/elinnberg/Genome_analysis/assets/114988747/f1bac897-96eb-4e5c-98a0-e44c2b6e98a2)
@@ -80,7 +80,7 @@ Here, different cultivars of the fruit were gathered based on that the smaples w
 For this volcano plot it seemingly looks like there is no significant genes of interest when comparing cultivars of the fruit. While not as many variations is to be expected when comparing the same tissue between cultivars, it is surprising that there are no significant genes in this analysis.
 This also makes it difficult to create a PCA plot do compare the two deseq calculations. 
 
-### PCA plot
+#### PCA plot
 ![01_pca_plot](https://github.com/elinnberg/Genome_analysis/assets/114988747/415e8edc-cfc2-41cc-b0c4-7356c374251b)
 
 This showcases the variance between the different types of samples. Generally, the aril in both species are quite far apart from the other types of tissues, which shows how different they are in their expression. A lot of the samples from aril are close together in the plot, indicating their similarity. However, all of them are not as close as one would expect based on the Volcano plot. The leaf and root are close together on the plot, as would be expected since they are both on the outside of the plant.
