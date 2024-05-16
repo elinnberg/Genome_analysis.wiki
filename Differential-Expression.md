@@ -47,6 +47,7 @@ Enzymes involved in cysteine and methionine metabolism
 (NAC) domain-containing protein -
 
 **2596_t:**
+
 Belongs to the ubiquitin-conjugating enzyme family 
 
 
