@@ -71,8 +71,9 @@ Acts as a regulator in contact with strees. Makes sense that it is located at th
 
 **3136_t:**
 
-transcription factor 
-
+Transcription factor 
+ 
+#### Volcano plot aril
 Here, different cultivars of the fruit were gathered based on that the smaples were taken from the aril of the fruit. The two cultivars were musang king and Monthong.
 ![02_volcano_plot_aril](https://github.com/elinnberg/Genome_analysis/assets/114988747/93b96600-021b-4750-b5b5-244d167631a6)
 
