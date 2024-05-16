@@ -72,3 +72,5 @@ This also makes it difficult to create a PCA plot do compare the two deseq calcu
 ### Discussion
 In the rsult comparing tissues it is apparent that the aril f the fruit expresses a lot of genes that could be common within the flesh of a fruit. And the heatmap showcases that there is a large differnec ebetween the genes expressed in the aril vs other tissues, which is to be expected as they are very different to another. With tissues asuch as leaf, root and stem showing more simialrities to another in expression. 
 The litterature this project is based on mentions how the analysis found high expressions of sulfur-containing metabolites in the alil (possibly connecting to its distinct smell and flavour). It has not really been found in the most important genes here.
+
+Something important to take into account is that this analysis in comparison to the litterature, only focuses on one single scaffold, which might not be coding for the types of enzymes found in the article. It might be located somewhere else in the genome.
