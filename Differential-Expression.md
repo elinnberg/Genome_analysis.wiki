@@ -10,8 +10,7 @@ of the Musang King cultivar, including ripe fruit arils and stem, leaf,
 and roots. In addition, we sequenced RNA from ripe fruit arils of
 two other durian cultivars"
 
-Here, different at the metadata and the samples are used for the different analysis. One metadata file to usewhen you want to look at cultivars vs tissue. By only choosing transcripts from one cultivar when regarding the difference in the expression on different parts of the fruit and
-Only choosing one part of the fruit when looking at expression between cultivars for the same tissue.
+Different identifiers from the metadata and the samples are used for the different analysis. One metadata file to use when you want to look at cultivars vs tissues. By only choosing transcripts from one cultivar (musang king) when regarding the difference in the expression on different parts of the fruit and choosing one part of the fruit (aril) when looking at expression between cultivars for the same tissue.
 
 ## Presenting & Interperating results
 Here, the samples beginning with SRR604 were chosen, as they were the isolates provided from the Musang King cultivar of the Durian fruit. The samples were collected from different parts of the fruit (aril, stem, root, leaf)
@@ -86,7 +85,7 @@ This also makes it difficult to create a PCA plot do compare the two deseq calcu
 This showcases the variance between the different types of samples. Generally, the aril in both species are quite far apart from the other types of tissues, which shows how different they are in their expression. A lot of the samples from aril are close together in the plot, indicating their similarity. However, all of them are not as close as one would expect based on the Volcano plot. The leaf and root are close together on the plot, as would be expected since they are both on the outside of the plant.
 
 ### Discussion
-In the rsult comparing tissues it is apparent that the aril f the fruit expresses a lot of genes that could be common within the flesh of a fruit. And the heatmap showcases that there is a large difference between the genes expressed in the aril vs other tissues, which is to be expected as they are very different to another. With tissues asuch as leaf, root and stem showing more simialrities to another in expression. 
-The litterature this project is based on mentions how the analysis found high expressions of sulfur-containing metabolites in the aril (possibly connecting to its distinct smell and flavour). It has not really been found in the most important genes here.
+In the rsult comparing tissues it is apparent that the aril of the fruit expresses a lot of genes that could be common within the flesh of a fruit. And the heatmap showcases that there is a large difference between the genes expressed in the aril vs other tissues, which is to be expected as they are very different to another. With tissues asuch as leaf, root and stem showing more simialrities to another in expression. 
+The litterature this project is based on mentions how the analysis found high expressions of sulfur-containing metabolites in the aril (possibly connecting to its distinct smell and flavour). It has not really been found in the most important genes here. Again, the genemark, used as the base of the htseq counts, might not have been the most detailed and an improvement would definetly be to manage to load an augustus file instead of the genemark one.
 
 Something important to take into account is that this analysis in comparison to the litterature, only focuses on one single scaffold, which might not be coding for the types of enzymes found in the article. It might be located somewhere else in the genome. Which could also be an explanation for not many significant differences between the musang king and Monthong. Even though Monthong is the cultivar without the sulfury smell, the genes coded on scaffold 10 might have a similar function between these 2 cultivars.
