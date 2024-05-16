@@ -30,7 +30,9 @@ _**Expressed highly in alil:**_
 Streptophyta	S	invertase inhibitor	
 This is a type of invertase inhibitors that is in higher plants as essential regulators of sucrose metabolism such that there is enough sucrose present in the plant. These genes were highly expressed in the aril, ehich makes sense since that part of the fruit has the most sugar.
 
-**1239_t:**	-
+**1239_t:**
+
+Pkinase: These are protein kinases, which are enzymes that modify other proteins by adding phosphate groups to them.
 
 **1324_t:**
 
@@ -48,7 +50,7 @@ Enzymes involved in cysteine and methionine metabolism
 
 **2596_t:**
 
-Belongs to the ubiquitin-conjugating enzyme family 
+Belongs to the ubiquitin-conjugating enzyme family. Enzymes responsible for the attachment of ubiquitin to cellular proteins
 
 
 _**Expressed highly in other tissues**_:
