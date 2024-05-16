@@ -42,7 +42,7 @@ DNA binding domain
 **2389_t:**
 
 Cys_Met_Meta_PP
-Enzymes involved in cysteine and methionine metabolism
+Enzymes involved in cysteine and methionine metabolism.
 
 **151_t:**
 
@@ -62,7 +62,7 @@ Is to be expected since DNA binding is needed in multiple parts of an organism.
 
 **241_t:**
 
-Alpha-1,4-glucan-protein synthase (UDP-forming)
+Alpha-1,4-glucan-protein synthase (UDP-forming).
 
 **2650_t:**
 
