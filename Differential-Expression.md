@@ -66,3 +66,4 @@ Here, different cultivars of the fruit were gathered based on that the smaples w
 ![02_volcano_plot_aril](https://github.com/elinnberg/Genome_analysis/assets/114988747/93b96600-021b-4750-b5b5-244d167631a6)
 
 For this volcano plot it seemingly looks like there is no significant genes of interest when comparing cultivars of the fruit. While not as many variations is to be expected when comparing the same tissue between cultivars, it is surprising that there are no significant genes in this analysis.
+This also makes it difficult to create a PCA plot do compare the two deseq calculations. 
