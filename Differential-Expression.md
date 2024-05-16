@@ -25,41 +25,41 @@ Most improtant genes and found data regarding them, from the funtional annotatio
 
 _**Expressed highly in alil:**_
 
-**2811_t**	Streptophyta	S	invertase inhibitor	
+**2811_t:**	Streptophyta	S	invertase inhibitor	
 This is a type of invertase inhibitors that is in higher plants as essential regulators of sucrose metabolism such that there is enough sucrose present in the plant. These genes were highly expressed in the aril, ehich makes sense since that part of the fruit has the most sugar.
 
-**1239_t**	-
+**1239_t:**	-
 
-**1324_t**	Myb_DNA-bind_4
+**1324_t:**	Myb_DNA-bind_4
 DNA binding domain
 
-**2389_t**	Cys_Met_Meta_PP
+**2389_t:**	Cys_Met_Meta_PP
 Enzymes involved in cysteine and methionine metabolism
 
-**151_t**       NAM
+**151_t:**       NAM
 (NAC) domain-containing protein -
 
-**2596_t**
+**2596_t:**
 Belongs to the ubiquitin-conjugating enzyme family 
 
 
 _**Expressed highly in other tissues**_:
 
-**2532_g**
+**2532_g:**
 
 WRKY Transcription Factor (DNA-binding).
 Is to be expected since DNA binding is needed in multiple parts of an organism.
 
-**241_t**
+**241_t:**
 
 Alpha-1,4-glucan-protein synthase (UDP-forming)
 
-**2650_t**
+**2650_t:**
 
 ethylene-responsive transcription factor.
 Acts as a regulator in contact with strees. Makes sense that it is located at the outer parts of the fruit such as the root and stem.
 
-**3136_t**
+**3136_t:**
 
 transcription factor 
 
