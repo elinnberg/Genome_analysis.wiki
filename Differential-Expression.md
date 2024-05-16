@@ -80,6 +80,10 @@ Here, different cultivars of the fruit were gathered based on that the smaples w
 For this volcano plot it seemingly looks like there is no significant genes of interest when comparing cultivars of the fruit. While not as many variations is to be expected when comparing the same tissue between cultivars, it is surprising that there are no significant genes in this analysis.
 This also makes it difficult to create a PCA plot do compare the two deseq calculations. 
 
+### PCA plot
+![01_pca_plot](https://github.com/elinnberg/Genome_analysis/assets/114988747/415e8edc-cfc2-41cc-b0c4-7356c374251b)
+
+
 ### Discussion
 In the rsult comparing tissues it is apparent that the aril f the fruit expresses a lot of genes that could be common within the flesh of a fruit. And the heatmap showcases that there is a large differnec ebetween the genes expressed in the aril vs other tissues, which is to be expected as they are very different to another. With tissues asuch as leaf, root and stem showing more simialrities to another in expression. 
 The litterature this project is based on mentions how the analysis found high expressions of sulfur-containing metabolites in the alil (possibly connecting to its distinct smell and flavour). It has not really been found in the most important genes here.
