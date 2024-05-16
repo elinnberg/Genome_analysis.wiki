@@ -68,3 +68,5 @@ Here, different cultivars of the fruit were gathered based on that the smaples w
 
 For this volcano plot it seemingly looks like there is no significant genes of interest when comparing cultivars of the fruit. While not as many variations is to be expected when comparing the same tissue between cultivars, it is surprising that there are no significant genes in this analysis.
 This also makes it difficult to create a PCA plot do compare the two deseq calculations. 
+
+### Discussion
