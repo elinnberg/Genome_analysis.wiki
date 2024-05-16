@@ -20,4 +20,4 @@ The result from QUAST. We have a bit over 400 contigs. The indication of a good 
 This graph showcases how we have several contigs that are quite large, which is indication of a good assembly.
 
 ### RepeatMasker
-Repeatmasker is used for assembly fine tuning. Here is the improved assembly provided from pilon inserted to detect repeats in the assembly and thereafter masking them to be able to ignore repeats with further analysis.
+Repeatmasker is used for assembly fine tuning. Here is the improved assembly provided from pilon inserted to detect repeats in the assembly and thereafter masking them to be able to ignore repeats with further analysis. In this project, the assembly was softmasked (as is RepeatMaskers default).
