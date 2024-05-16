@@ -27,7 +27,7 @@ _**Expressed highly in alil:**_
 
 **2811_t:**
 
-Streptophyta	S	invertase inhibitor	
+Streptophyta	S	invertase inhibitor.	
 This is a type of invertase inhibitors that is in higher plants as essential regulators of sucrose metabolism such that there is enough sucrose present in the plant. These genes were highly expressed in the aril, ehich makes sense since that part of the fruit has the most sugar.
 
 **1239_t:**
