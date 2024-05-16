@@ -70,4 +70,4 @@ For this volcano plot it seemingly looks like there is no significant genes of i
 This also makes it difficult to create a PCA plot do compare the two deseq calculations. 
 
 ### Discussion
-In the rsult comparing tissues it is apparent that the aril f the fruit expresses a lot of genes that could be common within the flesh of a fruit. And the heatmap showcases that there is a large differnec ebetween the genes expressed in the aril vs other tissues, which is to be expected as they are very different to another. 
+In the rsult comparing tissues it is apparent that the aril f the fruit expresses a lot of genes that could be common within the flesh of a fruit. And the heatmap showcases that there is a large differnec ebetween the genes expressed in the aril vs other tissues, which is to be expected as they are very different to another. With tissues asuch as leaf, root and stem showing more simialrities to another in expression. 
