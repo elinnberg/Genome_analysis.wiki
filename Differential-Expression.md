@@ -38,7 +38,7 @@ Pkinase: These are protein kinases, which are enzymes that modify other proteins
 Myb_DNA-bind_4
 DNA binding domain
 
-**2389_t:**
+**<font color="red">2389_t:</font>**
 
 Cys_Met_Meta_PP
 Enzymes involved in cysteine and methionine metabolism.
