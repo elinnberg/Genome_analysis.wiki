@@ -42,7 +42,7 @@ DNA binding domain
 
 Cys_Met_Meta_PP
 Enzymes involved in cysteine and methionine metabolism.
-Is listed with GO term (from eggnogmapper) that is relevant to **Sulfur compound metabolic process**. The term encompasses pathways involving sulfur- containing compounds. It is therefore related to sulfur metabolism.
+Is listed with GO term (from eggnogmapper) that is relevant to **Sulfur compound metabolic process**. The term encompasses pathways involving sulfur- containing compounds. It is therefore related to sulfur metabolism. Methionine metabolism is a precursor in ethylene biosynthesis. So it could also be a gene relevant for **ethylene processes**.
 
 **151_t:**
 
@@ -66,8 +66,7 @@ Alpha-1,4-glucan-protein synthase (UDP-forming).
 
 **2650_t:**
 
-ethylene-responsive transcription factor.
-Acts as a regulator in contact with strees. (This makes sense that it is located at the outer parts of the fruit such as the root and stem).
+Ethylene-responsive transcription factor. Acts as a regulator in contact with strees. (This makes sense that it is located at the outer parts of the fruit such as the root and stem). Therefore relevant in **ethylene processes**.
 
 **3136_t:**
 
