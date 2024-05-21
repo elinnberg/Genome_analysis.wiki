@@ -92,6 +92,7 @@ This volcano plot is the result of 2 musang king aril samples and one from Month
 ### Heatmap of Cultivars
 ![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/f9a321bc-7f21-4e02-87b2-14606470f673)
 
+The first 7 genes are related to DNA bidning and ATP processes that could be present in multiple plants. However these are not visible in the Musang King cultivars. This could potentially be due to different methods of extraction, or perhaps differennt performance of the sequencing of the RNAseq, since it was sequenced in different experiments.
 
 
 ### Discussion
