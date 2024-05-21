@@ -42,6 +42,7 @@ DNA binding domain
 
 Cys_Met_Meta_PP
 Enzymes involved in cysteine and methionine metabolism.
+Is listed with GO term (from eggnogmapper) that is relevant to **Sulfur compound metabolic process**. The term encompasses pathways involving sulfur- containing compounds. It is therefore related to sulfur metabolism.
 
 **151_t:**
 
