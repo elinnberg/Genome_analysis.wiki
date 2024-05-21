@@ -46,7 +46,7 @@ Is listed with GO term (from eggnogmapper) that is relevant to **Sulfur compound
 
 **151_t:**
 
-(NAC) domain-containing protein -
+(NAC) domain-containing protein.They can regulate gene expression in response to ethylene and play roles in fruit ripening and stress responses. Which means that this gene is relate to **ethylene processes**.
 
 **2596_t:**
 
