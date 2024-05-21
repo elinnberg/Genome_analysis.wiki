@@ -82,7 +82,8 @@ For this volcano plot it seemingly looks like there is no significant genes of i
 ![01_pca_plot](https://github.com/elinnberg/Genome_analysis/assets/114988747/415e8edc-cfc2-41cc-b0c4-7356c374251b)
 
 This showcases the variance between the different types of samples. Generally, the aril in both species are quite far apart from the other types of tissues, which shows how different they are in their expression. A lot of the samples from aril are close together in the plot, indicating their similarity. However, all of them are not as close as one would expect based on the Volcano plot. The leaf and root are close together on the plot, as would be expected since they are both on the outside of the plant.
-Bases on the results from the PCA-plot another differental expression was performed for the aril based on solely the aril samples thata re far away from another (SRR6040094, SRR6040097 and SRR6156066).
+
+Based on the results from the PCA-plot another differental expression was performed for the aril based on solely the aril samples that are far away from another (SRR6040094, SRR6040097 and SRR6156066).
 
 ### Volcano plot aril - 3 samples
 ![04_volcano_plot_aril](https://github.com/elinnberg/Genome_analysis/assets/114988747/5811db72-7623-4c2a-a01e-309e1380677c)
@@ -99,6 +100,7 @@ However there are some one genes that are higly expressed in the Musang King cul
 
 ### Discussion
 In the result comparing tissues it is apparent that the aril of the fruit expresses a lot of genes that could be common within the flesh of a fruit. And the heatmap showcases that there is a large difference between the genes expressed in the aril vs other tissues, which is to be expected as they are very different to another. With tissues asuch as leaf, root and stem showing more simialrities to another in expression. 
+
 The litterature this project is based on mentions how the analysis found high expressions of sulfur-containing metabolites and proteins involved in ethylene regulation in the aril of the musang king cultivar of the duran fruit. This is the cultivar that has the distinct potent smell and flavour. Which could indicate that these findings are conencted to its flavour. At least one sulfur-related gene was found here among the significant genes found in the aril of the musang king cultivar. As well as a few genes involved in ethylene processes. Which confirms that these are present int he aril of the musang king. However, the comparison between the cultivars did not provide any genes of significance.
 
 For the analysis regarding the different cultivars: When scaled down, one key difference in expression of sulfur-containing metabolites could be found between single samples. However, since it was scaled down, no final conclusions can be drawn. When using all smaples gathered for this experiment, no statistically significant genes were found between the different cultivars. Again, the genemark, used as the base of the htseq counts, might not have been the most detailed and an improvement for better results would definetly be to manage to load an augustus file instead of the genemark one.
