@@ -66,7 +66,7 @@ Alpha-1,4-glucan-protein synthase (UDP-forming).
 **2650_t:**
 
 ethylene-responsive transcription factor.
-Acts as a regulator in contact with strees. Makes sense that it is located at the outer parts of the fruit such as the root and stem.
+Acts as a regulator in contact with strees. (This makes sense that it is located at the outer parts of the fruit such as the root and stem).
 
 **3136_t:**
 
