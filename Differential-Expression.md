@@ -17,7 +17,7 @@ Here, the samples beginning with SRR604 were chosen, as they were the isolates p
 #### Volcano plot Musang King cultivar
 ![01_volcano_plot_musangking](https://github.com/elinnberg/Genome_analysis/assets/114988747/f1bac897-96eb-4e5c-98a0-e44c2b6e98a2)
 
-#### Heatmap
+#### Heatmap of tissues
 ![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/59e684b2-4049-4933-8fc0-9b65b41b39dd)
 
 Most improtant genes and found data regarding them, from the funtional annotation in eggnogmapper:
@@ -88,6 +88,10 @@ Bases on the results from the PCA-plot another differental expression was perfor
 ![04_volcano_plot_aril](https://github.com/elinnberg/Genome_analysis/assets/114988747/5811db72-7623-4c2a-a01e-309e1380677c)
 
 This volcano plot is the result of 2 musang king aril samples and one from Monthong.
+
+### Heatmap of Cultivars
+![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/f9a321bc-7f21-4e02-87b2-14606470f673)
+
 
 
 ### Discussion
