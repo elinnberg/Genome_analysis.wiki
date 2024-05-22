@@ -16,9 +16,11 @@ Different identifiers from the metadata and the samples are used for the differe
 Here, the samples beginning with SRR604 were chosen, as they were the isolates provided from the Musang King cultivar of the Durian fruit. The samples were collected from different parts of the fruit (aril, stem, root, leaf)
 
 **Volcano plot Musang King cultivar**
+
 ![01_volcano_plot_musangking](https://github.com/elinnberg/Genome_analysis/assets/114988747/f1bac897-96eb-4e5c-98a0-e44c2b6e98a2)
 
 **Heatmap of tissues**
+
 ![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/59e684b2-4049-4933-8fc0-9b65b41b39dd)
 
 Most improtant genes and found data regarding them, from the funtional annotation in eggnogmapper:
@@ -74,12 +76,14 @@ Ethylene-responsive transcription factor. Acts as a regulator in contact with st
 Transcription factor 
  
 **Volcano plot aril - 5 samples**
+
 Here, different cultivars of the fruit were gathered based on that the smaples were taken from the aril of the fruit. The two cultivars were musang king and Monthong. In total there were 5 samples: 2 from Musang King and 3 from Monthong.
 ![02_volcano_plot_aril](https://github.com/elinnberg/Genome_analysis/assets/114988747/93b96600-021b-4750-b5b5-244d167631a6)
 
 For this volcano plot it seemingly looks like there is no significant genes of interest when comparing cultivars of the fruit. While not as many variations is to be expected when comparing the same tissue between cultivars, it is surprising that there are no significant genes in this analysis. It might be possible that if the braker annotation through augustus could possibly have resulted in a more detailed volcano plot.
 
 **PCA plot**
+
 ![01_pca_plot](https://github.com/elinnberg/Genome_analysis/assets/114988747/415e8edc-cfc2-41cc-b0c4-7356c374251b)
 
 This showcases the variance between the different types of samples. Generally, the aril in both species are quite far apart from the other types of tissues, which shows how different they are in their expression. A lot of the samples from aril are close together in the plot, indicating their similarity. However, all of them are not as close as one would expect based on the Volcano plot. The leaf and root are close together on the plot, as would be expected since they are both on the outside of the plant.
@@ -87,11 +91,13 @@ This showcases the variance between the different types of samples. Generally, t
 Based on the results from the PCA-plot another differental expression was performed for the aril based on solely the aril samples that are far away from another (SRR6040094, SRR6040097 and SRR6156066).
 
 **Volcano plot aril - 3 samples**
+
 ![04_volcano_plot_aril](https://github.com/elinnberg/Genome_analysis/assets/114988747/5811db72-7623-4c2a-a01e-309e1380677c)
 
 This volcano plot is the result of 2 musang king aril samples and one from Monthong.
 
 **Heatmap of Cultivars**
+
 ![image](https://github.com/elinnberg/Genome_analysis/assets/114988747/f9a321bc-7f21-4e02-87b2-14606470f673)
 
 The first 7 genes are related to DNA bidning and ATP processes that could be present in multiple plants. However these are not visible in the Musang King cultivars. This could potentially be due to different methods of extraction, or perhaps differennt performance of the sequencing of the RNAseq, since it was sequenced in different experiments.
