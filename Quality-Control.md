@@ -6,7 +6,7 @@ Quality control is perfromed on the provided illumina short reads through the pr
 ![2024-05-15 (1)](https://github.com/elinnberg/Genome_analysis/assets/114988747/9a103796-316a-409a-b20c-20ce70ebdeb8)
 
 
-The results indicated a quite high quality in the sample (as to be expected since the smaples used for this project were already processed somewhat). There are a lot of even graphs.
+The results indicated a quite high quality in the sample (as to be expected since the samples used for this project were already processed somewhat). There are a lot of even graphs.
 
 Quality control is also performed on the transcriptome for the functional annotation. FastQC is performed on the paired end reads beofre trimming generates the result below, read 1 to the elft, read 2 to the right.
 <p align="center">
@@ -15,6 +15,8 @@ Quality control is also performed on the transcriptome for the functional annota
 </p>
 
 ## Trimmomatic
+
+After using trimmomatic the FastQC results showcased some improvement. Especially in the variance of the quality score becoming a bit tighter.
 
 <p align="center">
   <img src="https://github.com/elinnberg/Genome_analysis/assets/114988747/5b20a53f-49df-4e39-8bc2-34930cf3c929" alt="Image 1" width="300"/>
