@@ -99,7 +99,7 @@ The first 7 genes are related to DNA bidning and ATP processes that could be pre
 However there are some one genes that are higly expressed in the Musang King cultivar that is not as much in the Monthong Cultivar, one of these: **2611_t** is a gene coding for. Glutamate-cysteine ligase (GSH1), which is highly relevant to sulfur regulation since it is tied to sulfur metabolism.
 
 
-### Discussion
+## Discussion
 In the result comparing tissues it is apparent that the aril of the fruit expresses a lot of genes that could be common within the flesh of a fruit. And the heatmap showcases that there is a large difference between the genes expressed in the aril vs other tissues, which is to be expected as they are very different to another. With tissues asuch as leaf, root and stem showing more simialrities to another in expression. 
 
 The litterature this project is based on mentions how the analysis found high expressions of sulfur-containing metabolites and proteins involved in ethylene regulation in the aril of the musang king cultivar of the duran fruit. This is the cultivar that has the distinct potent smell and flavour. Which could indicate that these findings are conencted to its flavour. At least one sulfur-related gene was found here among the significant genes found in the aril of the musang king cultivar. As well as a few genes involved in ethylene processes. Which confirms that these are present int he aril of the musang king. However, the comparison between the cultivars did not provide any genes of significance.
