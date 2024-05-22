@@ -15,3 +15,9 @@ Quality control is also performed on the transcriptome for the functional annota
 </p>
 
 ## Trimmomatic
+
+<p align="center">
+  <img src="https://github.com/elinnberg/Genome_analysis/assets/114988747/5b20a53f-49df-4e39-8bc2-34930cf3c929" alt="Image 1" width="300"/>
+  <img src="https://github.com/elinnberg/Genome_analysis/assets/114988747/92e9b8b0-7338-4f95-a92a-3dcbe5178556" alt="Image 2" width="300"/>
+</p>
+
