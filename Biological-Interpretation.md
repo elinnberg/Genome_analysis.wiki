@@ -1,5 +1,6 @@
 ## Presenting & Interperating results
-Here, the samples beginning with SRR604 were chosen, as they were the isolates provided from the Musang King cultivar of the Durian fruit. The samples were collected from different parts of the fruit (aril, stem, root, leaf)
+The plots and heatmaps have all been generated using the information from the differential expression analysis.
+For the first volcano plot here, the samples beginning with SRR604 were chosen, as they were the isolates provided from the Musang King cultivar of the Durian fruit. The samples were collected from different parts of the fruit (aril, stem, root, leaf)
 
 **Volcano plot Musang King cultivar**
 
